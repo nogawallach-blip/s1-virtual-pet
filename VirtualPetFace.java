@@ -33,8 +33,7 @@ import javax.swing.JTextPane;
 import javax.swing.Timer;
 import javax.swing.border.Border;
 
-
-public class VirtualPetFace extends JFrame implements ActionListener{
+{
 
     private final int WIDTH = 400;
     private final int HEIGHT = 400;
